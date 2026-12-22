@@ -1,0 +1,40 @@
+{
+  "username": "minhaz33345",
+  "name": "MINH",
+  "role": "Full-stack developer building clean web apps and interactive UIs.",
+  "location": "BAC NINH, VIETNAM",
+  "photo": { "path": "profile/avatar.jpg", "crop": { "x": 0.08, "y": 0.045, "size": 0.84 } },
+  "about": [
+    { "message": "feat: building animated SVG cards for my GitHub profile", "date": "today" },
+    { "message": "chore: exploring TypeScript patterns and performance optimization", "date": "this week" },
+    { "message": "ship: launched a full-stack task manager web app", "date": "last month" },
+    { "message": "init: started coding and shipping side projects", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" }, { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" }, { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" }, { "name": "Express", "icon": "express" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" }, { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" }, { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" }, { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" }, { "name": "GitHub", "icon": "github" },
+    { "name": "Vite", "icon": "vite" }, { "name": "Figma", "icon": "figma" }
+  ],
+  "projects": [
+    { "name": "portfolio-v2", "url": "https://github.com/minhaz33345/portfolio-v2", "description": "Modern developer portfolio with smooth transitions and responsive design.", "language": "TypeScript", "tags": ["Next.js", "Tailwind CSS", "Animation"] },
+    { "name": "taskflow-app", "url": "https://github.com/minhaz33345/taskflow-app", "description": "Full-stack Kanban task manager with real-time updates and auth.", "language": "TypeScript", "tags": ["React", "Node.js", "PostgreSQL"] },
+    { "name": "dev-notes-api", "url": "https://github.com/minhaz33345/dev-notes-api", "description": "Lightweight REST API for saving, tagging, and searching markdown notes.", "language": "JavaScript", "tags": ["Express", "MongoDB", "REST"] },
+    { "name": "ui-grid-kit", "url": "https://github.com/minhaz33345/ui-grid-kit", "description": "Reusable dark-mode UI components inspired by contribution graphs.", "language": "CSS", "tags": ["React", "CSS", "Design System"] }
+  ],
+  "links": [
+    { "label": "Facebook", "icon": "facebook", "url": "https://www.facebook.com/share/1D9whcrLPQ/?mibextid=wwXIfr" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/minhaz33345" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com/in/minhaz33345" },
+    { "label": "Email", "icon": "email", "url": "mailto:ntuanminh379@gmail.com" }
+  ],
+  "languageColors": { "TypeScript": "#3178C6", "JavaScript": "#F1E05A", "CSS": "#663399" },
+  "colors": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
+}
